@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes · Richard Calderón</title>
+  <meta name="description" content="Short explainers about how microfluidic chips work, and news from the field.">
+  <style>
+    :root{--ink:#1d1d1f;--gray:#6e6e73;--light:#f5f5f7;--blue:#0066cc;--blue2:#2997ff;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+    .gnav{position:sticky;top:0;z-index:40;background:rgba(22,22,23,.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+    .gnav .wrap{display:flex;align-items:center;gap:26px;height:48px;max-width:1200px}
+    .gnav a{color:#e8e8ed;font-size:13px;opacity:.85;white-space:nowrap}
+    .gnav .me{font-weight:600;font-size:15px;opacity:1;margin-right:auto}
+    header{padding:96px 0 40px}
+    .eyebrow{font-size:21px;font-weight:600;color:var(--gray);margin:0 0 10px}
+    h1{font-size:clamp(40px,6vw,64px);line-height:1.06;font-weight:600;margin:0 0 18px;letter-spacing:-.01em}
+    .lede{font-size:21px;color:var(--gray);max-width:720px;margin:0}
+    .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:110px}
+    .note{background:var(--light);border-radius:22px;padding:28px 28px 30px;color:var(--ink);display:flex;flex-direction:column;min-height:230px;transition:transform .4s}
+    .note:hover{text-decoration:none;transform:translateY(-3px)}
+    .note .kind{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gray)}
+    .note h3{font-size:21px;line-height:1.2;font-weight:600;margin:10px 0}
+    .note p{font-size:15px;color:var(--gray);margin:0}
+    .note .date{margin-top:auto;padding-top:18px;font-size:13px;color:var(--gray)}
+    .note .draft{color:#b64400}
+    .empty{color:var(--gray);font-size:19px;padding-bottom:110px}
+    footer{background:var(--light);color:var(--gray);font-size:12px;padding:22px 0 30px}
+    @media(max-width:900px){.notes{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){.notes{grid-template-columns:1fr}.gnav .hide{display:none}}
+  </style>
+</head>
+<body>
+<nav class="gnav" aria-label="Site">
+  <div class="wrap"><a class="me" href="../">Richard Calderón</a><a class="hide" href="../#molds">Molds</a><a class="hide" href="../#chips">Chips</a><a href="../#contact">Contact</a></div>
+</nav>
+<header class="wrap">
+  <p class="eyebrow">Notes</p>
+  <h1>Explainers and news from microfluidics.</h1>
+  <p class="lede">Short posts about how chips work and what is new in the field.</p>
+</header>
+<main class="wrap">
+  <div class="notes" id="notes-list"></div>
+  <p class="empty" id="empty" hidden>The first posts are on the way.</p>
+</main>
+<footer><div class="wrap">Richard Calderón, Lima.</div></footer>
+<script src="posts.js"></script>
+<script>
+(function(){
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(ch){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]; }); };
+  var link = function(u){ return /^(https?:)?\/\//.test(u) ? u : '../' + u; };
+  var show = function(){
+    var list = (window.POSTS || []).concat(window.DRAFTS || []);
+    if (!list.length) { document.getElementById('empty').hidden = false; return; }
+    document.getElementById('notes-list').innerHTML = list.map(function(n){
+      return '<a class="note" href="' + esc(link(n.url)) + '"><span class="kind">' + esc(n.kind) + (n.draft ? ' <span class="draft">· draft, only on this computer</span>' : '') +
+        '</span><h3>' + esc(n.title) + '</h3><p>' + esc(n.summary) + '</p><span class="date">' + esc(n.date) + '</span></a>';
+    }).join('');
+  };
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    var s = document.createElement('script'); s.src = 'drafts.js'; s.onload = show; s.onerror = show; document.head.appendChild(s);
+  } else { show(); }
+})();
+</script>
+</body>
+</html>

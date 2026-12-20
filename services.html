@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Services — Richard Calderón</title>
+  <meta name="description" content="Fixed-scope engineering consulting: COMSOL multiphysics simulation, ANSYS structural FEA, 3D CAD & reverse engineering (Creality Raptor X), and functional MSLA/PDMS prototyping. Remote worldwide and on-site in Lima, Peru.">
+  <meta property="og:title" content="Engineering Services — Richard Calderón">
+  <meta property="og:description" content="COMSOL simulation, ANSYS FEA, 3D CAD & laser reverse engineering, and MSLA/PDMS prototyping.">
+  <meta property="og:image" content="https://richardcb23-ship-it.github.io/images/render-chip.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#030407">
+  <script>document.documentElement.className='js'</script>
+  <style>
+    :root{
+      --ink:#1d1d1f;--gray:#6e6e73;--gray2:#86868b;--light:#f5f5f7;--line:#d2d2d7;
+      --blue:#0066cc;--blue2:#2997ff;
+      --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+      --ease:cubic-bezier(.25,.1,.25,1);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    img{display:block;max-width:100%;height:auto}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    :focus-visible{outline:2px solid var(--blue2);outline-offset:3px;border-radius:4px}
+    .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+    .wide{max-width:1200px;margin:0 auto;padding:0 22px}
+    section{padding:96px 0;position:relative}
+    .light{background:var(--light)}
+    p{margin:0 0 16px}
+    h2{font-size:clamp(30px,3.6vw,40px);line-height:1.1;font-weight:600;letter-spacing:-.01em;margin:0 0 14px;max-width:860px}
+    .lede{font-size:clamp(19px,2.1vw,22px);line-height:1.45;color:var(--gray);max-width:760px;margin:0 0 20px}
+    .lede b{color:var(--ink);font-weight:600}
+
+    /* nav */
+    .gnav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.82);border-bottom:1px solid rgba(0,0,0,.07);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+    .gnav .bar{display:flex;align-items:center;gap:28px;height:48px}
+    .gnav .bar > a,.gnav .links a{color:var(--ink);font-size:13px;opacity:.8;white-space:nowrap}
+    .gnav .bar > a:hover,.gnav .links a:hover{opacity:1;text-decoration:none}
+    .gnav .bar > .me{font-weight:600;font-size:15px;opacity:1;margin-right:auto}
+    .gnav .links{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+    .gnav .links::-webkit-scrollbar{display:none}
+    .gnav .links a.active{opacity:1;font-weight:600;color:var(--blue)}
+
+    /* dark blue sections */
+    .deep{background:radial-gradient(900px 520px at 90% 0%,rgba(41,151,255,.11),transparent 62%),linear-gradient(165deg,#000 0%,#030407 55%,#07101d 100%);color:#f5f5f7}
+    .deep a{color:#6cb6ff}
+    .deep .lede,.deep .kicker{color:#a1a1a6}
+    .deep .lede b{color:#f5f5f7}
+    .deep .bio{color:#d2d2d7}
+
+    /* hero */
+    .hero{padding:80px 0 88px}
+    .kicker{font-size:17px;font-weight:600;color:var(--gray);margin:0 0 12px}
+    .hero h1{font-size:clamp(40px,5.4vw,58px);line-height:1.06;font-weight:600;letter-spacing:-.015em;margin:0 0 18px;max-width:780px}
+    .bio{font-size:clamp(19px,2vw,21px);line-height:1.5;margin:0 0 28px;max-width:700px}
+    .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin:0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:999px;background:var(--blue2);color:#030407 !important;font-weight:600;font-size:16px;transition:transform .2s var(--ease),opacity .2s}
+    .btn:hover{text-decoration:none;opacity:.92;transform:translateY(-1px)}
+
+    /* service tiles */
+    .cards{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .card{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+    .card .vis{aspect-ratio:16/10;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #ececf0}
+    .card .vis img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+    .card .vis.fit img{object-fit:contain;padding:16px}
+    .card:hover .vis img{transform:scale(1.03)}
+    .card .txt{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
+    .card .tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin:0 0 8px}
+    .card h3{font-size:23px;line-height:1.18;font-weight:600;margin:0 0 10px;letter-spacing:-.005em}
+    .card p{font-size:16px;line-height:1.5;color:var(--gray);margin:0 0 14px}
+    .card .deliver{margin-top:auto;padding-top:14px;border-top:1px solid #ececf0;font-size:14px;line-height:1.45;color:var(--ink)}
+    .card .deliver b{font-weight:600}
+
+    /* steps */
+    .steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+    .steps li{counter-increment:s;font-size:16px;line-height:1.5;color:var(--gray)}
+    .steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:600;font-size:16px;margin-bottom:14px}
+    .steps b{display:block;color:var(--ink);font-size:19px;margin-bottom:6px;font-weight:600}
+
+    /* contact */
+    .mail{font-size:clamp(24px,3.4vw,34px);font-weight:600;letter-spacing:-.01em}
+    .contact .cta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:17px}
+    footer{background:var(--light);color:var(--gray);font-size:12px;line-height:1.4;padding:22px 0 30px}
+    footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+    /* reveal */
+    .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .js .rv.in{opacity:1;transform:none}
+    .js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}
+
+    @media(max-width:760px){
+      section{padding:72px 0}
+      .hero{padding:56px 0 64px}
+      .cards,.steps{grid-template-columns:1fr}
+      .gnav .bar{gap:18px}
+      .gnav .bar > .me{font-size:14px}
+      .gnav .links{gap:18px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:18px}
+      .card .txt{padding:22px 22px 26px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .js .rv{opacity:1;transform:none;transition:none}
+      .card .vis img,.btn{transition:none}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="gnav" aria-label="Sections">
+  <div class="wide bar">
+    <a class="me" href="index.html">Richard Calderón</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#work">Projects</a>
+      <a href="index.html#lab">Equipment</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="services.html" class="active" aria-current="page">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero deep">
+  <div class="wrap">
+    <p class="kicker rv">Remote worldwide · On-site in Lima, Peru</p>
+    <h1 class="rv">Engineering Services &amp; Consulting</h1>
+    <p class="bio rv d1">Fixed-scope technical work for startups, R&amp;D teams, clinics, and manufacturers: multiphysics simulation, structural FEA, precision 3D scanning and CAD, and functional prototyping. Clear deliverables, direct communication in English or Spanish.</p>
+    <p class="hero-cta rv d2">
+      <a class="btn" href="mailto:richard.cb.23@gmail.com?subject=Engineering%20project%20inquiry">Request a quote</a>
+      <a href="index.html#work">See portfolio work &rsaquo;</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="light" id="offerings">
+    <div class="wrap">
+      <h2 class="rv">What I can help you build</h2>
+      <p class="lede rv">Each project is scoped around specific files, validation metrics, and deadlines — not open-ended hourly billing.</p>
+      <ul class="cards">
+        <li class="card rv">
+          <div class="vis"><img src="images/sep410-trajectories.jpg" width="1215" height="693" alt="3D COMSOL particle trajectories in a curved microchannel" loading="lazy"></div>
+          <div class="txt">
+            <p class="tag">Simulation · Remote</p>
+            <h3>Multiphysics &amp; Microfluidics Simulation (COMSOL)</h3>
+            <p>Channel and device modeling for laminar flow, particle tracing, mixing, diffusion, and transport of diluted species before you spend money on fabrication.</p>
+            <p class="deliver"><b>Deliverables:</b> Parametric COMSOL model, velocity/pressure/concentration plots, geometry recommendations, and a concise technical summary.</p>
+          </div>
+        </li>
+
+        <li class="card rv d1">
+          <div class="vis fit"><img src="images/mandible-vonmises.png" width="1150" height="631" alt="ANSYS von Mises stress analysis of a reconstructed mandible" loading="lazy"></div>
+          <div class="txt">
+            <p class="tag">FEA · Remote</p>
+            <h3>Structural FEA &amp; Biomechanical Analysis (ANSYS)</h3>
+            <p>Static structural and stress validation for mechanical parts, biomedical implants, enclosures, and anatomical reconstructions under realistic loading conditions.</p>
+            <p class="deliver"><b>Deliverables:</b> Cleaned simulation geometry, mesh quality details, von Mises stress and deformation maps, safety-factor assessment, and report PDF.</p>
+          </div>
+        </li>
+
+        <li class="card rv">
+          <div class="vis fit"><img src="images/dogmotion-cad-sativa.png" width="1117" height="815" alt="CAD prosthesis design built over a 3D scan" loading="lazy"></div>
+          <div class="txt">
+            <p class="tag">CAD &amp; Metrology · Remote or Lima</p>
+            <h3>3D CAD, Parametric Design &amp; Reverse Engineering</h3>
+            <p>Parametric modeling in Fusion 360 and Rhino + Grasshopper, plus laser 3D scanning with a Creality Raptor X in Lima to reconstruct discontinued or broken parts accurately.</p>
+            <p class="deliver"><b>Deliverables:</b> Clean native CAD and STEP/IGES files ready for CNC machining, tooling, or additive manufacturing, plus STL/3MF meshes.</p>
+          </div>
+        </li>
+
+        <li class="card rv d1">
+          <div class="vis"><img src="images/render-chip.jpg" width="1920" height="1200" alt="Render of a resin-mold-cast PDMS microfluidic chip" loading="lazy"></div>
+          <div class="txt">
+            <p class="tag">Prototyping · Remote or Lima</p>
+            <h3>Functional Prototyping &amp; MSLA/PDMS Fabrication</h3>
+            <p>Printable resin molds for PDMS soft lithography, technical FDM/SLA functional prototypes, and DICOM-to-3D anatomical models segmented in 3D Slicer.</p>
+            <p class="deliver"><b>Deliverables:</b> Print-ready CAD/mold files (with exposure and post-curing notes) or physical prototypes fabricated in Lima.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2 class="rv">How a project works</h2>
+      <p class="lede rv">Straightforward process so you know cost, timeline, and outputs up front.</p>
+      <ol class="steps">
+        <li class="rv"><b>Scope &amp; fixed quote</b>Send a short brief, reference files (CAD, mesh, DICOM, or sketches), and your goal. I reply with a clear scope, fixed price, and turnaround date.</li>
+        <li class="rv d1"><b>Modeling &amp; validation</b>I build the geometry, run the simulation or scan, and share intermediate checkpoints so you can catch design adjustments early.</li>
+        <li class="rv d2"><b>Ready-to-use deliverables</b>You receive clean source files, STEP/STL exports, high-resolution plots, and a concise report summarizing assumptions and results.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact deep" id="contact">
+    <div class="wrap">
+      <h2 class="rv">Start a project</h2>
+      <p class="lede rv">Tell me briefly what you need modeled, simulated, scanned, or prototyped. You can write in English or Spanish.</p>
+      <p class="rv"><a class="mail" href="mailto:richard.cb.23@gmail.com">richard.cb.23@gmail.com</a></p>
+      <p class="cta rv"><a href="index.html">Portfolio home</a><a href="https://www.linkedin.com/in/richard-calderon/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/richardcb23-ship-it" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Richard Calderón, Lima, Peru.</span><span>Engineering services · CAD, Simulation &amp; Prototyping.</span></div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rv = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin: '0px 0px -8% 0px', threshold: 0.12});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>

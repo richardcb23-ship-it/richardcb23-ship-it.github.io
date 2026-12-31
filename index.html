@@ -293,7 +293,12 @@
               <li><a href="#p-rbc" data-open="m-rbc">ErythroSep and ErythroEncap<small>UTEC</small></a></li>
               <li><a href="#p-chl" data-open="m-chl">An ammonium gradient for microalgae<small>2026 · simulation</small></a></li>
               <li><a href="#p-fe" data-open="m-fe">Intestine-on-chip to measure iron transport<small>2026 · simulation</small></a></li>
-              <li><a href="#p-anat" data-open="m-anat">Anatomical models from CT scans<small>UTEC</small></a></li>
+            </ul>
+            <p class="fly-h" style="margin-top:18px"><a href="#scans">3D models from CT scans</a></p>
+            <ul class="fly-list">
+              <li><a href="#p-bladder" data-open="m-bladder">Bladder tumor model from a CT scan<small>2026</small></a></li>
+              <li><a href="#p-kidney" data-open="m-kidney">Lumbar spine with kidneys<small>UTEC</small></a></li>
+              <li><a href="#p-lung" data-open="m-lung">Lung in pieces<small>UTEC</small></a></li>
               <li><a href="#p-mand" data-open="m-mand">Stress analysis of a reconstructed mandible<small>UTEC</small></a></li>
             </ul>
           </div>
@@ -417,7 +422,7 @@
   <section class="light" id="chips">
     <div class="wrap">
       <h2 class="rv">More projects</h2>
-      <p class="lede rv">Chips, simulations and medical 3D models. The microalgae and iron chips are still simulation work, so for those there is only a sketch.</p>
+      <p class="lede rv">Chips and simulations. The microalgae and iron chips are still simulation work, so for those there is only a sketch.</p>
       <div class="tiles">
         <article class="tile span rv" id="p-sep">
           <div class="vis"><img src="images/sep410-trajectories.jpg" width="1215" height="693" alt="3D COMSOL particle trajectories in a curved channel, 10 micron particles in red and 4 micron particles in blue" loading="lazy"></div>
@@ -555,30 +560,79 @@
           </div>
         </article>
 
-        <article class="tile rv" id="p-anat">
-          <div class="vis fit"><img src="images/anatomy-front.png" width="824" height="887" alt="Lumbar spine L1 to L4 with kidneys, front view" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="scans" style="padding-top:0;scroll-margin-top:84px">
+    <div class="wrap">
+      <h2 class="rv">3D models from CT scans</h2>
+      <p class="lede rv">I segment the scan, clean the 3D model and prepare it for printing or simulation.</p>
+      <div class="tiles">
+        <article class="tile span rv" id="p-bladder">
+          <div class="vis"><img src="images/pelvis-wide.jpg" width="2100" height="900" alt="Render of a segmented pelvis with a bladder tumor in red, next to the teaching model on its stand" style="object-fit:contain" loading="lazy"></div>
           <div class="txt">
-            <h3>Anatomical models from CT scans</h3>
-            <p class="meta">UTEC</p>
-            <p>A lumbar spine with the kidneys, and a lung in pieces that snap together with magnets, for surgical planning and teaching.</p>
-            <button class="more" type="button" data-more="m-anat">Read more</button>
+            <h3>Bladder tumor model from a CT scan</h3>
+            <p class="meta">2026 · design</p>
+            <p>A real case turned into a full-size teaching model. The bladder has a window at the front that shows where the tumor sits, and the tumor can be taken out.</p>
+            <button class="more" type="button" data-more="m-bladder">Read more</button>
           </div>
-          <div class="more-body" id="m-anat" hidden>
-            <h3>Anatomical models from CT scans</h3>
-            <p class="meta">UTEC</p>
+          <div class="more-body" id="m-bladder" hidden>
+            <h3>Bladder tumor model from a CT scan</h3>
+            <p class="meta">2026 · design</p>
             <div class="strip">
-              <figure><img src="images/anatomy-front.png" width="824" height="887" alt="Lumbar spine L1 to L4 with kidneys, front view" loading="lazy"><figcaption>Lumbar spine (L1 to L4) with the kidneys.</figcaption></figure>
-              <figure><img src="images/anatomy-back.png" width="811" height="882" alt="Back view with renal arteries" loading="lazy"><figcaption>Back view with the renal arteries.</figcaption></figure>
-              <figure><img src="images/anatomy-side.png" width="722" height="892" alt="Side view of the spine model" loading="lazy"><figcaption>Side view.</figcaption></figure>
-              <figure><img src="images/anatomy-printed.png" width="429" height="601" alt="Multicolor print of the spine and kidneys" loading="lazy"><figcaption>The multicolor print.</figcaption></figure>
-              <figure><img src="images/lung-render.png" width="848" height="820" alt="Lung model in pieces with magnet slots" loading="lazy"><figcaption>Lung in pieces, with slots for magnets.</figcaption></figure>
-              <figure><img src="images/lung-assembly.png" width="905" height="769" alt="Exploded view of the lung model" loading="lazy"><figcaption>Exploded view.</figcaption></figure>
-              <figure><img src="images/lung-printed.png" width="557" height="602" alt="Printed lung model, assembled" loading="lazy"><figcaption>The printed lung, assembled.</figcaption></figure>
+              <figure><img src="images/pelvis-front.jpg" width="1068" height="1100" alt="Front view of a pelvis with vessels, rectum, uterus, clear bladder and a red tumor" loading="lazy"><figcaption>The segmented pelvis, with the tumor in red inside the bladder.</figcaption></figure>
+              <figure><img src="images/pelvis-back.jpg" width="987" height="1100" alt="Back view of the segmented pelvis" loading="lazy"><figcaption>Back view.</figcaption></figure>
+              <figure><img src="images/pelvis-model.jpg" width="1100" height="1038" alt="Teaching model with a clear bladder, a red tumor and part of the pubic bones on a dark stand" loading="lazy"><figcaption>The model for printing. I kept only the part of the pelvis around the bladder.</figcaption></figure>
+              <figure><img src="images/pelvis-parts.jpg" width="1100" height="1082" alt="Exploded view of the model with its connecting pins" loading="lazy"><figcaption>Exploded view. The pins that join the parts are designed for TPU.</figcaption></figure>
             </div>
-            <p>Models made from CT scans for surgical planning and teaching: a lumbar spine with the kidneys, and a lung in pieces that snap together with magnets. I segmented them in 3D Slicer, cleaned the meshes in Meshmixer and printed them in multicolor FDM.</p>
+            <p>I started from an anonymized CT scan. TotalSegmentator gave me the bones and most of the organs. It does not segment the tumor, so I did that part with a Python program: the tumor was outlined slice by slice, refined by gray level and checked in the axial, coronal and sagittal planes.</p>
+            <p>The whole pelvis is about 30 cm wide, so for the model I cut it down to the pubic bones, bladder, uterus and rectum, at real size. The parts are joined with pins, and the tumor comes out through the top of the bladder. It is a teaching model and is not meant for diagnosis.</p>
+            <p class="tools">Tools: TotalSegmentator for the bones and organs, Python for the tumor and the printable parts, and Blender for the renders.</p>
           </div>
         </article>
-        <article class="tile rv d1" id="p-mand">
+        <article class="tile rv" id="p-kidney">
+          <div class="vis fit"><img src="images/kidney-front.jpg" style="padding:10px" width="840" height="980" alt="Lumbar spine L1 to L4 with both kidneys and renal arteries on a stand, front view" loading="lazy"></div>
+          <div class="txt">
+            <h3>Lumbar spine with kidneys</h3>
+            <p class="meta">UTEC · printed</p>
+            <p>Vertebrae L1 to L4 with the discs, both kidneys and the renal arteries, for surgical planning and teaching.</p>
+            <button class="more" type="button" data-more="m-kidney">Read more</button>
+          </div>
+          <div class="more-body" id="m-kidney" hidden>
+            <h3>Lumbar spine with kidneys</h3>
+            <p class="meta">UTEC · printed</p>
+            <div class="strip">
+              <figure><img src="images/kidney-front.jpg" width="840" height="980" alt="Lumbar spine with kidneys, front view" loading="lazy"><figcaption>Front view, with the kidneys and the renal arteries.</figcaption></figure>
+              <figure><img src="images/kidney-back.jpg" width="840" height="980" alt="Lumbar spine with kidneys, back view" loading="lazy"><figcaption>Back view.</figcaption></figure>
+              <figure><img src="images/kidney-side.jpg" width="840" height="980" alt="Lumbar spine with kidneys, side view" loading="lazy"><figcaption>Side view.</figcaption></figure>
+              <figure><img src="images/anatomy-printed.png" width="429" height="601" alt="Printed model of the spine and kidneys" loading="lazy"><figcaption>The printed model.</figcaption></figure>
+            </div>
+            <p>A model made from a CT scan, with the L1 to L4 vertebrae, the discs, both kidneys and the renal arteries. The vertebrae are separate parts joined by connectors, and the model stands on its own base.</p>
+            <p>I segmented it in 3D Slicer, cleaned the mesh in Meshmixer and printed it in FDM.</p>
+          </div>
+        </article>
+        <article class="tile rv d1" id="p-lung">
+          <div class="vis fit"><img src="images/lung-model.jpg" style="padding:10px" width="1018" height="984" alt="Model of both lungs with the trachea on a green base" loading="lazy"></div>
+          <div class="txt">
+            <h3>Lung in pieces</h3>
+            <p class="meta">UTEC · printed</p>
+            <p>Both lungs with the airway, split into parts that snap together with magnets.</p>
+            <button class="more" type="button" data-more="m-lung">Read more</button>
+          </div>
+          <div class="more-body" id="m-lung" hidden>
+            <h3>Lung in pieces</h3>
+            <p class="meta">UTEC · printed</p>
+            <div class="strip">
+              <figure><img src="images/lung-model.jpg" width="1018" height="984" alt="Model of both lungs with the trachea on a green base" loading="lazy"><figcaption>The model on its base.</figcaption></figure>
+              <figure><img src="images/lung-assembly.png" width="905" height="769" alt="See-through view of the lung model with the magnet slots" loading="lazy"><figcaption>See-through view, with the airway and the slots for the magnets.</figcaption></figure>
+              <figure><img src="images/lung-printed.png" width="557" height="602" alt="Printed lung model, assembled" loading="lazy"><figcaption>The printed lung, assembled.</figcaption></figure>
+            </div>
+            <p>A lung model made from a CT scan for surgical planning and teaching. It comes apart in pieces, and magnets hold them together.</p>
+            <p>I segmented it in 3D Slicer, cleaned the mesh in Meshmixer and printed it in FDM.</p>
+          </div>
+        </article>
+        <article class="tile span rv" id="p-mand">
           <div class="vis fit"><img src="images/mandible-vonmises.png" width="1150" height="631" alt="Deformation and von Mises stress in the mandible" loading="lazy"></div>
           <div class="txt">
             <h3>Stress analysis of a reconstructed mandible</h3>
